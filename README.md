@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2213-longest-substring-of-one-repeating-character](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/3702-longest-subsequence-with-non-zero-bitwise-xor) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3731-find-missing-elements](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/3731-find-missing-elements) |
@@ -42,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1510-stone-game-iv](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/1510-stone-game-iv) |
 | [1563-stone-game-v](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/1563-stone-game-v) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 ## Game Theory
 |  |
 | ------- |
@@ -195,6 +197,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1140-stone-game-ii](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/1140-stone-game-ii) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 ## Nim Game
 |  |
 | ------- |
@@ -235,4 +238,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0004-median-of-two-sorted-arrays) |
+## Li Chao Tree
+|  |
+| ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 <!---LeetCode Topics End-->
