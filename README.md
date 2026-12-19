@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1386-cinema-seat-allocation](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/1386-cinema-seat-allocation) |
 | [1406-stone-game-iii](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/1406-stone-game-iii) |
 | [1563-stone-game-v](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/1563-stone-game-v) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
@@ -65,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0010-regular-expression-matching](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0010-regular-expression-matching) |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0030-substring-with-concatenation-of-all-words) |
 | [0127-word-ladder](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0127-word-ladder) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
@@ -202,6 +204,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0015-3sum](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0015-3sum) |
 | [0042-trapping-rain-water](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0042-trapping-rain-water) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 ## Prefix Sum
 |  |
