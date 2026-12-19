@@ -164,6 +164,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0023-merge-k-sorted-lists](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0023-merge-k-sorted-lists) |
 | [0743-network-delay-time](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0743-network-delay-time) |
 ## Shortest Path
 |  |
@@ -243,6 +244,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0002-add-two-numbers) |
+| [0023-merge-k-sorted-lists](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0023-merge-k-sorted-lists) |
 ## Binary Search
 |  |
 | ------- |
@@ -251,6 +253,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0004-median-of-two-sorted-arrays) |
+| [0023-merge-k-sorted-lists](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0023-merge-k-sorted-lists) |
 | [0053-maximum-subarray](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0053-maximum-subarray) |
 ## Li Chao Tree
 |  |
@@ -264,4 +267,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0042-trapping-rain-water) |
+## Merge Sort
+|  |
+| ------- |
+| [0023-merge-k-sorted-lists](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0023-merge-k-sorted-lists) |
+## Tournament Sort
+|  |
+| ------- |
+| [0023-merge-k-sorted-lists](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0023-merge-k-sorted-lists) |
 <!---LeetCode Topics End-->
