@@ -50,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0005-longest-palindromic-substring) |
 | [0010-regular-expression-matching](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0010-regular-expression-matching) |
 | [0032-longest-valid-parentheses](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0032-longest-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0042-trapping-rain-water) |
@@ -79,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0005-longest-palindromic-substring](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0005-longest-palindromic-substring) |
 | [0010-regular-expression-matching](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0010-regular-expression-matching) |
 | [0020-valid-parentheses](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0020-valid-parentheses) |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0030-substring-with-concatenation-of-all-words) |
@@ -238,6 +240,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0005-longest-palindromic-substring) |
 | [0015-3sum](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0015-3sum) |
 | [0042-trapping-rain-water](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0042-trapping-rain-water) |
 | [0295-find-median-from-data-stream](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0295-find-median-from-data-stream) |
@@ -384,4 +387,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0070-climbing-stairs) |
+## Manacher
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0005-longest-palindromic-substring) |
 <!---LeetCode Topics End-->
