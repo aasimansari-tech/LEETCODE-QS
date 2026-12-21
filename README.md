@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0001-two-sum) |
 | [0004-median-of-two-sorted-arrays](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0004-median-of-two-sorted-arrays) |
+| [0011-container-with-most-water](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0015-3sum) |
 | [0042-trapping-rain-water](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0042-trapping-rain-water) |
 | [0049-group-anagrams](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0049-group-anagrams) |
@@ -232,6 +233,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0011-container-with-most-water) |
 | [1386-cinema-seat-allocation](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/1386-cinema-seat-allocation) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/3348-smallest-divisible-digit-product-ii) |
@@ -243,6 +245,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0005-longest-palindromic-substring) |
+| [0011-container-with-most-water](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0015-3sum) |
 | [0042-trapping-rain-water](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0042-trapping-rain-water) |
 | [0295-find-median-from-data-stream](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0295-find-median-from-data-stream) |
