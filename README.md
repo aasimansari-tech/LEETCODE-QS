@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0016-3sum-closest](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0018-4sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0027-remove-element](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0027-remove-element) |
 | [0037-sudoku-solver](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0037-sudoku-solver) |
 | [0041-first-missing-positive](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0041-first-missing-positive) |
 | [0042-trapping-rain-water](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0042-trapping-rain-water) |
@@ -277,6 +278,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0016-3sum-closest](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0018-4sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0027-remove-element](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0027-remove-element) |
 | [0042-trapping-rain-water](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0042-trapping-rain-water) |
 | [0295-find-median-from-data-stream](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0295-find-median-from-data-stream) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/1961-check-if-string-is-a-prefix-of-array) |
