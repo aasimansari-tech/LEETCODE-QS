@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0051-n-queens](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0053-maximum-subarray) |
 | [0056-merge-intervals](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0056-merge-intervals) |
+| [0066-plus-one](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0066-plus-one) |
 | [0084-largest-rectangle-in-histogram](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0084-largest-rectangle-in-histogram) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0198-house-robber](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0198-house-robber) |
@@ -53,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0012-integer-to-roman](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0013-roman-to-integer) |
 | [0029-divide-two-integers](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0029-divide-two-integers) |
+| [0066-plus-one](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0066-plus-one) |
 | [0070-climbing-stairs](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0070-climbing-stairs) |
 | [0877-stone-game](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0877-stone-game) |
 | [1140-stone-game-ii](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/1140-stone-game-ii) |
