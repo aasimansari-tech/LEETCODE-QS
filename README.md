@@ -65,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0010-regular-expression-matching](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0010-regular-expression-matching) |
 | [0032-longest-valid-parentheses](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0032-longest-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0042-trapping-rain-water) |
+| [0044-wildcard-matching](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0044-wildcard-matching) |
 | [0053-maximum-subarray](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0053-maximum-subarray) |
 | [0070-climbing-stairs](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0070-climbing-stairs) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -104,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0030-substring-with-concatenation-of-all-words) |
 | [0032-longest-valid-parentheses](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0032-longest-valid-parentheses) |
+| [0044-wildcard-matching](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0044-wildcard-matching) |
 | [0049-group-anagrams](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0049-group-anagrams) |
 | [0076-minimum-window-substring](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0076-minimum-window-substring) |
 | [0127-word-ladder](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0127-word-ladder) |
@@ -122,6 +124,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0010-regular-expression-matching](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0010-regular-expression-matching) |
 | [0021-merge-two-sorted-lists](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0021-merge-two-sorted-lists) |
 | [0025-reverse-nodes-in-k-group](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0025-reverse-nodes-in-k-group) |
+| [0044-wildcard-matching](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0044-wildcard-matching) |
 ## Minimax
 |  |
 | ------- |
@@ -265,6 +268,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0011-container-with-most-water) |
+| [0044-wildcard-matching](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0044-wildcard-matching) |
 | [1386-cinema-seat-allocation](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/1386-cinema-seat-allocation) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/3348-smallest-divisible-digit-product-ii) |
