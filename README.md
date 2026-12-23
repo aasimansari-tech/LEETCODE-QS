@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0041-first-missing-positive](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0041-first-missing-positive) |
 | [0042-trapping-rain-water](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0042-trapping-rain-water) |
 | [0049-group-anagrams](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0049-group-anagrams) |
+| [0051-n-queens](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0053-maximum-subarray) |
 | [0056-merge-intervals](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0056-merge-intervals) |
 | [0084-largest-rectangle-in-histogram](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0084-largest-rectangle-in-histogram) |
@@ -263,6 +264,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0037-sudoku-solver](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0037-sudoku-solver) |
+| [0051-n-queens](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0051-n-queens) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/3348-smallest-divisible-digit-product-ii) |
 ## Greedy
 |  |
@@ -446,6 +448,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0037-sudoku-solver](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0037-sudoku-solver) |
+| [0051-n-queens](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0051-n-queens) |
 ## Dancing Links
 |  |
 | ------- |
