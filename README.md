@@ -51,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0009-palindrome-number](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0009-palindrome-number) |
 | [0012-integer-to-roman](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0013-roman-to-integer) |
+| [0029-divide-two-integers](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0029-divide-two-integers) |
 | [0070-climbing-stairs](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0070-climbing-stairs) |
 | [0877-stone-game](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0877-stone-game) |
 | [1140-stone-game-ii](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/1140-stone-game-ii) |
@@ -331,6 +332,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0029-divide-two-integers](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0029-divide-two-integers) |
 | [1386-cinema-seat-allocation](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/1386-cinema-seat-allocation) |
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/3702-longest-subsequence-with-non-zero-bitwise-xor) |
 ## Linked List
