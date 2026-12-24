@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0056-merge-intervals](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0056-merge-intervals) |
 | [0066-plus-one](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0066-plus-one) |
 | [0084-largest-rectangle-in-histogram](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0084-largest-rectangle-in-histogram) |
+| [0088-merge-sorted-array](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0198-house-robber](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0198-house-robber) |
 | [0200-number-of-islands](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0200-number-of-islands) |
@@ -188,6 +189,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0018-4sum](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0018-4sum) |
 | [0049-group-anagrams](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0049-group-anagrams) |
 | [0056-merge-intervals](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0056-merge-intervals) |
+| [0088-merge-sorted-array](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0088-merge-sorted-array) |
 | [0295-find-median-from-data-stream](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0295-find-median-from-data-stream) |
 | [0347-top-k-frequent-elements](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0347-top-k-frequent-elements) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
@@ -312,6 +314,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0027-remove-element](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0027-remove-element) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0042-trapping-rain-water](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0042-trapping-rain-water) |
+| [0088-merge-sorted-array](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0088-merge-sorted-array) |
 | [0295-find-median-from-data-stream](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0295-find-median-from-data-stream) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
