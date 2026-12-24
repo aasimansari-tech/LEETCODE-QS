@@ -54,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0012-integer-to-roman](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0013-roman-to-integer) |
 | [0029-divide-two-integers](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0029-divide-two-integers) |
+| [0060-permutation-sequence](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0060-permutation-sequence) |
 | [0066-plus-one](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0066-plus-one) |
 | [0070-climbing-stairs](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0070-climbing-stairs) |
 | [0319-bulb-switcher](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0319-bulb-switcher) |
@@ -135,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0024-swap-nodes-in-pairs](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0024-swap-nodes-in-pairs) |
 | [0025-reverse-nodes-in-k-group](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0025-reverse-nodes-in-k-group) |
 | [0044-wildcard-matching](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0044-wildcard-matching) |
+| [0060-permutation-sequence](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0060-permutation-sequence) |
 ## Minimax
 |  |
 | ------- |
