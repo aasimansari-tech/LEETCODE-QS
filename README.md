@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0053-maximum-subarray) |
 | [0056-merge-intervals](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0056-merge-intervals) |
 | [0066-plus-one](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0066-plus-one) |
+| [0068-text-justification](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0068-text-justification) |
 | [0084-largest-rectangle-in-histogram](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0084-largest-rectangle-in-histogram) |
 | [0088-merge-sorted-array](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -125,6 +126,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0049-group-anagrams) |
 | [0058-length-of-last-word](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0058-length-of-last-word) |
 | [0065-valid-number](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0065-valid-number) |
+| [0068-text-justification](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0068-text-justification) |
 | [0076-minimum-window-substring](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0076-minimum-window-substring) |
 | [0127-word-ladder](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0127-word-ladder) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/1961-check-if-string-is-a-prefix-of-array) |
@@ -516,4 +518,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0069-sqrtx) |
+## Simulation
+|  |
+| ------- |
+| [0068-text-justification](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0068-text-justification) |
 <!---LeetCode Topics End-->
