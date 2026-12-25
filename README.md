@@ -61,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0012-integer-to-roman](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0013-roman-to-integer) |
 | [0029-divide-two-integers](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0029-divide-two-integers) |
+| [0043-multiply-strings](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0043-multiply-strings) |
 | [0060-permutation-sequence](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0060-permutation-sequence) |
 | [0066-plus-one](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0069-sqrtx) |
@@ -124,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0030-substring-with-concatenation-of-all-words](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0030-substring-with-concatenation-of-all-words) |
 | [0032-longest-valid-parentheses](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0032-longest-valid-parentheses) |
 | [0038-count-and-say](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0038-count-and-say) |
+| [0043-multiply-strings](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0043-multiply-strings) |
 | [0044-wildcard-matching](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0044-wildcard-matching) |
 | [0049-group-anagrams](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0049-group-anagrams) |
 | [0058-length-of-last-word](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0058-length-of-last-word) |
@@ -525,5 +527,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0043-multiply-strings](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0043-multiply-strings) |
 | [0068-text-justification](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0068-text-justification) |
 <!---LeetCode Topics End-->
