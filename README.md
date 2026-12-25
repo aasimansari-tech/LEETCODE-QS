@@ -208,6 +208,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0094-binary-tree-inorder-traversal) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0133-clone-graph](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0133-clone-graph) |
 | [0200-number-of-islands](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0200-number-of-islands) |
@@ -406,6 +407,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0032-longest-valid-parentheses](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0032-longest-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0042-trapping-rain-water) |
 | [0084-largest-rectangle-in-histogram](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0084-largest-rectangle-in-histogram) |
+| [0094-binary-tree-inorder-traversal](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0094-binary-tree-inorder-traversal) |
 | [2104-sum-of-subarray-ranges](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/2104-sum-of-subarray-ranges) |
 ## Monotonic Stack
 |  |
@@ -447,10 +449,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Tree
 |  |
 | ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0094-binary-tree-inorder-traversal) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0124-binary-tree-maximum-path-sum) |
 ## Binary Tree
 |  |
 | ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0094-binary-tree-inorder-traversal) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0124-binary-tree-maximum-path-sum) |
 ## DP on Trees
 |  |
