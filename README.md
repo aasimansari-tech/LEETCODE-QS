@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0036-valid-sudoku](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0036-valid-sudoku) |
 | [0037-sudoku-solver](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0037-sudoku-solver) |
 | [0039-combination-sum](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0039-combination-sum) |
+| [0040-combination-sum-ii](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0040-combination-sum-ii) |
 | [0041-first-missing-positive](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0041-first-missing-positive) |
 | [0042-trapping-rain-water](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0042-trapping-rain-water) |
 | [0049-group-anagrams](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0049-group-anagrams) |
@@ -293,6 +294,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0022-generate-parentheses) |
 | [0037-sudoku-solver](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0037-sudoku-solver) |
 | [0039-combination-sum](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0039-combination-sum) |
+| [0040-combination-sum-ii](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0040-combination-sum-ii) |
 | [0051-n-queens](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0051-n-queens) |
 | [0052-n-queens-ii](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0052-n-queens-ii) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/3348-smallest-divisible-digit-product-ii) |
