@@ -37,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0084-largest-rectangle-in-histogram](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0085-maximal-rectangle) |
 | [0088-merge-sorted-array](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0088-merge-sorted-array) |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0198-house-robber](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0198-house-robber) |
 | [0200-number-of-islands](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0200-number-of-islands) |
@@ -419,6 +420,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0004-median-of-two-sorted-arrays](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0004-median-of-two-sorted-arrays) |
 | [0023-merge-k-sorted-lists](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0023-merge-k-sorted-lists) |
 | [0053-maximum-subarray](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0053-maximum-subarray) |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0347-top-k-frequent-elements](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0347-top-k-frequent-elements) |
 ## Li Chao Tree
 |  |
@@ -479,6 +481,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0100-same-tree](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0101-symmetric-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0124-binary-tree-maximum-path-sum) |
 ## Binary Tree
 |  |
@@ -487,6 +490,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0100-same-tree](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0101-symmetric-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0124-binary-tree-maximum-path-sum) |
 ## DP on Trees
 |  |
@@ -569,4 +573,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0043-multiply-strings](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0043-multiply-strings) |
 | [0068-text-justification](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0068-text-justification) |
 | [3842-toggle-light-bulbs](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/3842-toggle-light-bulbs) |
+## Binary Search Tree
+|  |
+| ------- |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 <!---LeetCode Topics End-->
