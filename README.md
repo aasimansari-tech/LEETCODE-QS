@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0045-jump-game-ii](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0045-jump-game-ii) |
 | [0046-permutations](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0047-permutations-ii) |
+| [0048-rotate-image](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0049-group-anagrams) |
 | [0051-n-queens](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0053-maximum-subarray) |
@@ -67,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0013-roman-to-integer) |
 | [0029-divide-two-integers](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0029-divide-two-integers) |
 | [0043-multiply-strings](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0043-multiply-strings) |
+| [0048-rotate-image](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0048-rotate-image) |
 | [0060-permutation-sequence](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0060-permutation-sequence) |
 | [0066-plus-one](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0069-sqrtx) |
@@ -255,6 +257,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0036-valid-sudoku](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0036-valid-sudoku) |
 | [0037-sudoku-solver](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0037-sudoku-solver) |
+| [0048-rotate-image](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0048-rotate-image) |
 | [0085-maximal-rectangle](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0085-maximal-rectangle) |
 | [0200-number-of-islands](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0200-number-of-islands) |
 | [0417-pacific-atlantic-water-flow](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0417-pacific-atlantic-water-flow) |
