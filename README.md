@@ -84,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1563-stone-game-v](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/1563-stone-game-v) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/3348-smallest-divisible-digit-product-ii) |
+| [3894-traffic-signal-color](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/3894-traffic-signal-color) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -154,6 +155,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/3348-smallest-divisible-digit-product-ii) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3894-traffic-signal-color](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/3894-traffic-signal-color) |
 ## Recursion
 |  |
 | ------- |
@@ -576,6 +578,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0043-multiply-strings](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0043-multiply-strings) |
 | [0068-text-justification](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0068-text-justification) |
 | [3842-toggle-light-bulbs](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/3894-traffic-signal-color) |
 ## Binary Search Tree
 |  |
 | ------- |
