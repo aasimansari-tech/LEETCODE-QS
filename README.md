@@ -167,6 +167,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0076-minimum-window-substring](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0076-minimum-window-substring) |
 | [0087-scramble-string](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0087-scramble-string) |
 | [0115-distinct-subsequences](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0115-distinct-subsequences) |
+| [0125-valid-palindrome](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0125-valid-palindrome) |
 | [0126-word-ladder-ii](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0127-word-ladder) |
 | [0132-palindrome-partitioning-ii](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0132-palindrome-partitioning-ii) |
@@ -396,6 +397,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0042-trapping-rain-water) |
 | [0061-rotate-list](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0061-rotate-list) |
 | [0088-merge-sorted-array](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0088-merge-sorted-array) |
+| [0125-valid-palindrome](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0125-valid-palindrome) |
 | [0295-find-median-from-data-stream](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0295-find-median-from-data-stream) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
