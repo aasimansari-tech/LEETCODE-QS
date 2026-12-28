@@ -66,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3718-smallest-missing-multiple-of-k](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3731-find-missing-elements](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/3731-find-missing-elements) |
 | [3842-toggle-light-bulbs](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/3842-toggle-light-bulbs) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Math
 |  |
 | ------- |
@@ -385,6 +386,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1140-stone-game-ii](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/1140-stone-game-ii) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Nim Game
 |  |
 | ------- |
