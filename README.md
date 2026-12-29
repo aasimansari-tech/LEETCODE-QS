@@ -57,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0188-best-time-to-buy-and-sell-stock-iv) |
 | [0198-house-robber](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0198-house-robber) |
 | [0200-number-of-islands](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0200-number-of-islands) |
+| [0212-word-search-ii](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0212-word-search-ii) |
 | [0322-coin-change](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0322-coin-change) |
 | [0347-top-k-frequent-elements](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0347-top-k-frequent-elements) |
 | [0417-pacific-atlantic-water-flow](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0417-pacific-atlantic-water-flow) |
@@ -185,6 +186,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0127-word-ladder](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0127-word-ladder) |
 | [0132-palindrome-partitioning-ii](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0132-palindrome-partitioning-ii) |
 | [0140-word-break-ii](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0140-word-break-ii) |
+| [0212-word-search-ii](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0212-word-search-ii) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/2213-longest-substring-of-one-repeating-character) |
@@ -319,6 +321,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0085-maximal-rectangle](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0085-maximal-rectangle) |
 | [0174-dungeon-game](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0174-dungeon-game) |
 | [0200-number-of-islands](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0200-number-of-islands) |
+| [0212-word-search-ii](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0212-word-search-ii) |
 | [0417-pacific-atlantic-water-flow](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0417-pacific-atlantic-water-flow) |
 | [0994-rotting-oranges](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0994-rotting-oranges) |
 ## Graph Theory
@@ -386,6 +389,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0052-n-queens-ii](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0052-n-queens-ii) |
 | [0126-word-ladder-ii](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0126-word-ladder-ii) |
 | [0140-word-break-ii](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0140-word-break-ii) |
+| [0212-word-search-ii](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0212-word-search-ii) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/3348-smallest-divisible-digit-product-ii) |
 ## Greedy
 |  |
@@ -609,6 +613,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0014-longest-common-prefix](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0014-longest-common-prefix) |
 | [0140-word-break-ii](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0140-word-break-ii) |
+| [0212-word-search-ii](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0212-word-search-ii) |
 ## Algorithm X
 |  |
 | ------- |
