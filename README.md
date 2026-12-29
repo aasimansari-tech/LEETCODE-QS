@@ -48,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0119-pascals-triangle-ii](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0119-pascals-triangle-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
+| [0135-candy](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0135-candy) |
 | [0136-single-number](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0136-single-number) |
 | [0198-house-robber](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0198-house-robber) |
 | [0200-number-of-islands](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0200-number-of-islands) |
@@ -379,6 +380,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0044-wildcard-matching](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0044-wildcard-matching) |
 | [0045-jump-game-ii](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0055-jump-game) |
+| [0135-candy](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0135-candy) |
 | [1386-cinema-seat-allocation](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/1386-cinema-seat-allocation) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/3348-smallest-divisible-digit-product-ii) |
