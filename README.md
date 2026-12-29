@@ -51,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0135-candy](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0135-candy) |
 | [0136-single-number](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0136-single-number) |
 | [0140-word-break-ii](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0140-word-break-ii) |
+| [0149-max-points-on-a-line](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0149-max-points-on-a-line) |
 | [0198-house-robber](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0198-house-robber) |
 | [0200-number-of-islands](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0200-number-of-islands) |
 | [0322-coin-change](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0322-coin-change) |
@@ -90,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0070-climbing-stairs) |
+| [0149-max-points-on-a-line](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0149-max-points-on-a-line) |
 | [0319-bulb-switcher](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0319-bulb-switcher) |
 | [0672-bulb-switcher-ii](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0672-bulb-switcher-ii) |
 | [0877-stone-game](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0877-stone-game) |
@@ -229,6 +231,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0133-clone-graph](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0133-clone-graph) |
 | [0140-word-break-ii](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0140-word-break-ii) |
 | [0146-lru-cache](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0146-lru-cache) |
+| [0149-max-points-on-a-line](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0149-max-points-on-a-line) |
 | [0347-top-k-frequent-elements](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0347-top-k-frequent-elements) |
 | [1386-cinema-seat-allocation](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/1386-cinema-seat-allocation) |
 | [2262-total-appeal-of-a-string](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/2262-total-appeal-of-a-string) |
@@ -654,4 +657,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Geometry
+|  |
+| ------- |
+| [0149-max-points-on-a-line](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0149-max-points-on-a-line) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [0149-max-points-on-a-line](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0149-max-points-on-a-line) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [0149-max-points-on-a-line](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0149-max-points-on-a-line) |
 <!---LeetCode Topics End-->
