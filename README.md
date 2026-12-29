@@ -40,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0064-minimum-path-sum](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0064-minimum-path-sum) |
 | [0066-plus-one](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0066-plus-one) |
 | [0068-text-justification](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0068-text-justification) |
+| [0073-set-matrix-zeroes](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0073-set-matrix-zeroes) |
 | [0084-largest-rectangle-in-histogram](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0085-maximal-rectangle) |
 | [0088-merge-sorted-array](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0088-merge-sorted-array) |
@@ -238,6 +239,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0037-sudoku-solver](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0037-sudoku-solver) |
 | [0041-first-missing-positive](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0041-first-missing-positive) |
 | [0049-group-anagrams](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0049-group-anagrams) |
+| [0073-set-matrix-zeroes](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0073-set-matrix-zeroes) |
 | [0076-minimum-window-substring](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0076-minimum-window-substring) |
 | [0126-word-ladder-ii](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0127-word-ladder) |
@@ -324,6 +326,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0059-spiral-matrix-ii](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0059-spiral-matrix-ii) |
 | [0063-unique-paths-ii](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0064-minimum-path-sum) |
+| [0073-set-matrix-zeroes](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0073-set-matrix-zeroes) |
 | [0085-maximal-rectangle](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0085-maximal-rectangle) |
 | [0174-dungeon-game](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0174-dungeon-game) |
 | [0200-number-of-islands](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0200-number-of-islands) |
