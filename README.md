@@ -62,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0200-number-of-islands) |
 | [0212-word-search-ii](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0212-word-search-ii) |
 | [0218-the-skyline-problem](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0218-the-skyline-problem) |
+| [0220-contains-duplicate-iii](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0220-contains-duplicate-iii) |
 | [0322-coin-change](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0322-coin-change) |
 | [0347-top-k-frequent-elements](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0347-top-k-frequent-elements) |
 | [0417-pacific-atlantic-water-flow](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0417-pacific-atlantic-water-flow) |
@@ -276,6 +277,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0056-merge-intervals](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0088-merge-sorted-array) |
+| [0220-contains-duplicate-iii](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0220-contains-duplicate-iii) |
 | [0295-find-median-from-data-stream](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0295-find-median-from-data-stream) |
 | [0347-top-k-frequent-elements](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0347-top-k-frequent-elements) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
@@ -472,6 +474,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0030-substring-with-concatenation-of-all-words) |
 | [0076-minimum-window-substring](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0076-minimum-window-substring) |
+| [0220-contains-duplicate-iii](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0220-contains-duplicate-iii) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 ## Segment Tree
@@ -482,6 +485,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0218-the-skyline-problem](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0218-the-skyline-problem) |
+| [0220-contains-duplicate-iii](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0220-contains-duplicate-iii) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/2213-longest-substring-of-one-repeating-character) |
 ## Bit Manipulation
 |  |
