@@ -104,6 +104,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0070-climbing-stairs) |
 | [0149-max-points-on-a-line](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0149-max-points-on-a-line) |
 | [0224-basic-calculator](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0224-basic-calculator) |
+| [0233-number-of-digit-one](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0233-number-of-digit-one) |
 | [0319-bulb-switcher](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0319-bulb-switcher) |
 | [0672-bulb-switcher-ii](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0672-bulb-switcher-ii) |
 | [0877-stone-game](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0877-stone-game) |
@@ -144,6 +145,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0174-dungeon-game](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0174-dungeon-game) |
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0188-best-time-to-buy-and-sell-stock-iv) |
 | [0198-house-robber](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0198-house-robber) |
+| [0233-number-of-digit-one](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0233-number-of-digit-one) |
 | [0322-coin-change](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0322-coin-change) |
 | [0877-stone-game](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0877-stone-game) |
 | [1140-stone-game-ii](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/1140-stone-game-ii) |
@@ -223,6 +225,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0050-powx-n](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0050-powx-n) |
 | [0060-permutation-sequence](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0060-permutation-sequence) |
 | [0224-basic-calculator](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0224-basic-calculator) |
+| [0233-number-of-digit-one](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0233-number-of-digit-one) |
 ## Minimax
 |  |
 | ------- |
