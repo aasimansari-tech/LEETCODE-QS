@@ -107,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0067-add-binary) |
 | [0069-sqrtx](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0070-climbing-stairs) |
+| [0089-gray-code](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0089-gray-code) |
 | [0149-max-points-on-a-line](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0149-max-points-on-a-line) |
 | [0224-basic-calculator](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0224-basic-calculator) |
 | [0233-number-of-digit-one](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0233-number-of-digit-one) |
@@ -435,6 +436,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0077-combinations](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0077-combinations) |
 | [0078-subsets](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0079-word-search) |
+| [0089-gray-code](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0089-gray-code) |
 | [0126-word-ladder-ii](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0126-word-ladder-ii) |
 | [0140-word-break-ii](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0140-word-break-ii) |
 | [0212-word-search-ii](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0212-word-search-ii) |
@@ -521,6 +523,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0029-divide-two-integers](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0029-divide-two-integers) |
 | [0067-add-binary](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0067-add-binary) |
 | [0078-subsets](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0078-subsets) |
+| [0089-gray-code](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0089-gray-code) |
 | [0136-single-number](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0136-single-number) |
 | [0672-bulb-switcher-ii](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0672-bulb-switcher-ii) |
 | [1386-cinema-seat-allocation](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/1386-cinema-seat-allocation) |
