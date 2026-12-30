@@ -208,6 +208,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0224-basic-calculator](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0224-basic-calculator) |
 | [0273-integer-to-english-words](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0273-integer-to-english-words) |
 | [0282-expression-add-operators](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0282-expression-add-operators) |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
@@ -312,6 +313,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0145-binary-tree-postorder-traversal](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0145-binary-tree-postorder-traversal) |
 | [0200-number-of-islands](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0207-course-schedule) |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0417-pacific-atlantic-water-flow](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0417-pacific-atlantic-water-flow) |
 | [0672-bulb-switcher-ii](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0672-bulb-switcher-ii) |
 | [0743-network-delay-time](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0743-network-delay-time) |
@@ -596,6 +598,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0146-lru-cache](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0146-lru-cache) |
 | [0295-find-median-from-data-stream](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0295-find-median-from-data-stream) |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0297-serialize-and-deserialize-binary-tree) |
 ## Data Stream
 |  |
 | ------- |
@@ -614,6 +617,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0124-binary-tree-maximum-path-sum](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0144-binary-tree-preorder-traversal](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0145-binary-tree-postorder-traversal) |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0297-serialize-and-deserialize-binary-tree) |
 ## Binary Tree
 |  |
 | ------- |
@@ -628,6 +632,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0124-binary-tree-maximum-path-sum](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0144-binary-tree-preorder-traversal](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0145-binary-tree-postorder-traversal) |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0297-serialize-and-deserialize-binary-tree) |
 ## DP on Trees
 |  |
 | ------- |
