@@ -63,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0212-word-search-ii](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0212-word-search-ii) |
 | [0218-the-skyline-problem](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0218-the-skyline-problem) |
 | [0220-contains-duplicate-iii](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0220-contains-duplicate-iii) |
+| [0239-sliding-window-maximum](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0239-sliding-window-maximum) |
 | [0322-coin-change](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0322-coin-change) |
 | [0347-top-k-frequent-elements](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0347-top-k-frequent-elements) |
 | [0417-pacific-atlantic-water-flow](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0417-pacific-atlantic-water-flow) |
@@ -382,6 +383,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0023-merge-k-sorted-lists) |
 | [0218-the-skyline-problem](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0218-the-skyline-problem) |
+| [0239-sliding-window-maximum](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0239-sliding-window-maximum) |
 | [0295-find-median-from-data-stream](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0295-find-median-from-data-stream) |
 | [0347-top-k-frequent-elements](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0347-top-k-frequent-elements) |
 | [0743-network-delay-time](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0743-network-delay-time) |
@@ -481,6 +483,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0030-substring-with-concatenation-of-all-words](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0030-substring-with-concatenation-of-all-words) |
 | [0076-minimum-window-substring](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0076-minimum-window-substring) |
 | [0220-contains-duplicate-iii](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0220-contains-duplicate-iii) |
+| [0239-sliding-window-maximum](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0239-sliding-window-maximum) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 ## Segment Tree
@@ -748,4 +751,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0218-the-skyline-problem](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0218-the-skyline-problem) |
+## Queue
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0239-sliding-window-maximum) |
+## Monotonic Queue
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0239-sliding-window-maximum) |
 <!---LeetCode Topics End-->
