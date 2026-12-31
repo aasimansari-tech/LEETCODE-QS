@@ -74,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0322-coin-change](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0322-coin-change) |
 | [0327-count-of-range-sum](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0327-count-of-range-sum) |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0329-longest-increasing-path-in-a-matrix) |
+| [0330-patching-array](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0330-patching-array) |
 | [0347-top-k-frequent-elements](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0347-top-k-frequent-elements) |
 | [0417-pacific-atlantic-water-flow](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0417-pacific-atlantic-water-flow) |
 | [0877-stone-game](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0877-stone-game) |
@@ -467,6 +468,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0055-jump-game](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0055-jump-game) |
 | [0135-candy](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0135-candy) |
 | [0321-create-maximum-number](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0321-create-maximum-number) |
+| [0330-patching-array](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0330-patching-array) |
 | [1386-cinema-seat-allocation](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/1386-cinema-seat-allocation) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/3348-smallest-divisible-digit-product-ii) |
