@@ -231,6 +231,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0140-word-break-ii](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0140-word-break-ii) |
 | [0168-excel-sheet-column-title](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0171-excel-sheet-column-number) |
+| [0205-isomorphic-strings](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0205-isomorphic-strings) |
 | [0212-word-search-ii](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0212-word-search-ii) |
 | [0214-shortest-palindrome](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0214-shortest-palindrome) |
 | [0224-basic-calculator](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0224-basic-calculator) |
@@ -299,6 +300,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0149-max-points-on-a-line](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0149-max-points-on-a-line) |
 | [0160-intersection-of-two-linked-lists](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0160-intersection-of-two-linked-lists) |
 | [0202-happy-number](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0202-happy-number) |
+| [0205-isomorphic-strings](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0205-isomorphic-strings) |
 | [0347-top-k-frequent-elements](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0347-top-k-frequent-elements) |
 | [1386-cinema-seat-allocation](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/1386-cinema-seat-allocation) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/2053-kth-distinct-string-in-an-array) |
