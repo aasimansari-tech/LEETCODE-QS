@@ -119,6 +119,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0149-max-points-on-a-line](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0149-max-points-on-a-line) |
 | [0168-excel-sheet-column-title](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0171-excel-sheet-column-number) |
+| [0202-happy-number](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0202-happy-number) |
 | [0224-basic-calculator](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0224-basic-calculator) |
 | [0233-number-of-digit-one](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0233-number-of-digit-one) |
 | [0273-integer-to-english-words](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0273-integer-to-english-words) |
@@ -296,6 +297,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0146-lru-cache](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0146-lru-cache) |
 | [0149-max-points-on-a-line](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0149-max-points-on-a-line) |
 | [0160-intersection-of-two-linked-lists](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0160-intersection-of-two-linked-lists) |
+| [0202-happy-number](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0202-happy-number) |
 | [0347-top-k-frequent-elements](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0347-top-k-frequent-elements) |
 | [1386-cinema-seat-allocation](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/1386-cinema-seat-allocation) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/2053-kth-distinct-string-in-an-array) |
@@ -512,6 +514,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0141-linked-list-cycle) |
 | [0160-intersection-of-two-linked-lists](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0160-intersection-of-two-linked-lists) |
+| [0202-happy-number](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0202-happy-number) |
 | [0295-find-median-from-data-stream](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0295-find-median-from-data-stream) |
 | [0321-create-maximum-number](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0321-create-maximum-number) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/1961-check-if-string-is-a-prefix-of-array) |
