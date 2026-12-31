@@ -219,6 +219,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0273-integer-to-english-words](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0273-integer-to-english-words) |
 | [0282-expression-add-operators](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0282-expression-add-operators) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0297-serialize-and-deserialize-binary-tree) |
+| [0301-remove-invalid-parentheses](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0301-remove-invalid-parentheses) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
@@ -342,6 +343,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0133-clone-graph](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0133-clone-graph) |
 | [0200-number-of-islands](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0207-course-schedule) |
+| [0301-remove-invalid-parentheses](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0301-remove-invalid-parentheses) |
 | [0322-coin-change](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0322-coin-change) |
 | [0417-pacific-atlantic-water-flow](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0417-pacific-atlantic-water-flow) |
 | [0672-bulb-switcher-ii](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0672-bulb-switcher-ii) |
@@ -445,6 +447,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0140-word-break-ii](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0140-word-break-ii) |
 | [0212-word-search-ii](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0212-word-search-ii) |
 | [0282-expression-add-operators](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0282-expression-add-operators) |
+| [0301-remove-invalid-parentheses](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0301-remove-invalid-parentheses) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/3348-smallest-divisible-digit-product-ii) |
 ## Greedy
 |  |
