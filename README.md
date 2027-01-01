@@ -77,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0329-longest-increasing-path-in-a-matrix) |
 | [0330-patching-array](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0330-patching-array) |
 | [0335-self-crossing](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0335-self-crossing) |
+| [0336-palindrome-pairs](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0336-palindrome-pairs) |
 | [0347-top-k-frequent-elements](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0347-top-k-frequent-elements) |
 | [0417-pacific-atlantic-water-flow](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0417-pacific-atlantic-water-flow) |
 | [0877-stone-game](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0877-stone-game) |
@@ -241,6 +242,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0282-expression-add-operators](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0282-expression-add-operators) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0301-remove-invalid-parentheses](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0301-remove-invalid-parentheses) |
+| [0336-palindrome-pairs](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0336-palindrome-pairs) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
@@ -304,6 +306,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0160-intersection-of-two-linked-lists](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0160-intersection-of-two-linked-lists) |
 | [0202-happy-number](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0202-happy-number) |
 | [0205-isomorphic-strings](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0205-isomorphic-strings) |
+| [0336-palindrome-pairs](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0336-palindrome-pairs) |
 | [0347-top-k-frequent-elements](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0347-top-k-frequent-elements) |
 | [1386-cinema-seat-allocation](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/1386-cinema-seat-allocation) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/2053-kth-distinct-string-in-an-array) |
@@ -760,6 +763,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0014-longest-common-prefix](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0014-longest-common-prefix) |
 | [0140-word-break-ii](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0140-word-break-ii) |
 | [0212-word-search-ii](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0212-word-search-ii) |
+| [0336-palindrome-pairs](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0336-palindrome-pairs) |
 ## Algorithm X
 |  |
 | ------- |
