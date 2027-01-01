@@ -71,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0218-the-skyline-problem](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0218-the-skyline-problem) |
 | [0219-contains-duplicate-ii](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0219-contains-duplicate-ii) |
 | [0220-contains-duplicate-iii](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0220-contains-duplicate-iii) |
+| [0228-summary-ranges](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0228-summary-ranges) |
 | [0239-sliding-window-maximum](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0239-sliding-window-maximum) |
 | [0312-burst-balloons](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0312-burst-balloons) |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0315-count-of-smaller-numbers-after-self) |
