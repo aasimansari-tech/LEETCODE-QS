@@ -76,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0327-count-of-range-sum](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0327-count-of-range-sum) |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0329-longest-increasing-path-in-a-matrix) |
 | [0330-patching-array](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0330-patching-array) |
+| [0335-self-crossing](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0335-self-crossing) |
 | [0347-top-k-frequent-elements](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0347-top-k-frequent-elements) |
 | [0417-pacific-atlantic-water-flow](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0417-pacific-atlantic-water-flow) |
 | [0877-stone-game](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0877-stone-game) |
@@ -125,6 +126,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0273-integer-to-english-words](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0273-integer-to-english-words) |
 | [0282-expression-add-operators](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0282-expression-add-operators) |
 | [0319-bulb-switcher](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0319-bulb-switcher) |
+| [0335-self-crossing](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0335-self-crossing) |
 | [0672-bulb-switcher-ii](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0672-bulb-switcher-ii) |
 | [0877-stone-game](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0877-stone-game) |
 | [1140-stone-game-ii](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/1140-stone-game-ii) |
@@ -823,6 +825,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0149-max-points-on-a-line](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0149-max-points-on-a-line) |
+| [0335-self-crossing](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0335-self-crossing) |
 ## Euclidean Algorithm
 |  |
 | ------- |
