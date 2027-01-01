@@ -80,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0336-palindrome-pairs](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0336-palindrome-pairs) |
 | [0347-top-k-frequent-elements](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0347-top-k-frequent-elements) |
 | [0354-russian-doll-envelopes](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0354-russian-doll-envelopes) |
+| [0363-max-sum-of-rectangle-no-larger-than-k](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0363-max-sum-of-rectangle-no-larger-than-k) |
 | [0417-pacific-atlantic-water-flow](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0417-pacific-atlantic-water-flow) |
 | [0877-stone-game](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0877-stone-game) |
 | [0994-rotting-oranges](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0994-rotting-oranges) |
@@ -406,6 +407,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0200-number-of-islands) |
 | [0212-word-search-ii](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0212-word-search-ii) |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0329-longest-increasing-path-in-a-matrix) |
+| [0363-max-sum-of-rectangle-no-larger-than-k](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0363-max-sum-of-rectangle-no-larger-than-k) |
 | [0417-pacific-atlantic-water-flow](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0417-pacific-atlantic-water-flow) |
 | [0994-rotting-oranges](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0994-rotting-oranges) |
 ## Graph Theory
@@ -534,6 +536,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Prefix Sum
 |  |
 | ------- |
+| [0363-max-sum-of-rectangle-no-larger-than-k](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0363-max-sum-of-rectangle-no-larger-than-k) |
 | [1140-stone-game-ii](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/1140-stone-game-ii) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/3964-minimum-lights-to-illuminate-a-road) |
@@ -565,6 +568,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0218-the-skyline-problem](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0218-the-skyline-problem) |
 | [0220-contains-duplicate-iii](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0220-contains-duplicate-iii) |
 | [0352-data-stream-as-disjoint-intervals](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0352-data-stream-as-disjoint-intervals) |
+| [0363-max-sum-of-rectangle-no-larger-than-k](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0363-max-sum-of-rectangle-no-larger-than-k) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/2213-longest-substring-of-one-repeating-character) |
 ## Bit Manipulation
 |  |
@@ -616,6 +620,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0327-count-of-range-sum](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0327-count-of-range-sum) |
 | [0352-data-stream-as-disjoint-intervals](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0352-data-stream-as-disjoint-intervals) |
 | [0354-russian-doll-envelopes](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0354-russian-doll-envelopes) |
+| [0363-max-sum-of-rectangle-no-larger-than-k](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0363-max-sum-of-rectangle-no-larger-than-k) |
 ## Divide and Conquer
 |  |
 | ------- |
