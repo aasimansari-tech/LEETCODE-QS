@@ -602,6 +602,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0074-search-a-2d-matrix](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0074-search-a-2d-matrix) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
+| [0278-first-bad-version](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0278-first-bad-version) |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0315-count-of-smaller-numbers-after-self) |
 | [0327-count-of-range-sum](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0327-count-of-range-sum) |
 ## Divide and Conquer
@@ -858,4 +859,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0332-reconstruct-itinerary](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0332-reconstruct-itinerary) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
