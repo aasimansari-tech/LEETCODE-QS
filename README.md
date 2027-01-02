@@ -89,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0391-perfect-rectangle](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0391-perfect-rectangle) |
 | [0403-frog-jump](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0403-frog-jump) |
 | [0407-trapping-rain-water-ii](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0407-trapping-rain-water-ii) |
+| [0410-split-array-largest-sum](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0410-split-array-largest-sum) |
 | [0417-pacific-atlantic-water-flow](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0417-pacific-atlantic-water-flow) |
 | [0877-stone-game](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0877-stone-game) |
 | [0994-rotting-oranges](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0994-rotting-oranges) |
@@ -188,6 +189,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0329-longest-increasing-path-in-a-matrix) |
 | [0354-russian-doll-envelopes](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0354-russian-doll-envelopes) |
 | [0403-frog-jump](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0403-frog-jump) |
+| [0410-split-array-largest-sum](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0410-split-array-largest-sum) |
 | [0877-stone-game](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0877-stone-game) |
 | [1140-stone-game-ii](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/1140-stone-game-ii) |
 | [1406-stone-game-iii](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/1406-stone-game-iii) |
@@ -524,6 +526,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0135-candy](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0135-candy) |
 | [0321-create-maximum-number](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0321-create-maximum-number) |
 | [0330-patching-array](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0330-patching-array) |
+| [0410-split-array-largest-sum](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0410-split-array-largest-sum) |
 | [1386-cinema-seat-allocation](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/1386-cinema-seat-allocation) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/3348-smallest-divisible-digit-product-ii) |
@@ -563,6 +566,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0363-max-sum-of-rectangle-no-larger-than-k](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0363-max-sum-of-rectangle-no-larger-than-k) |
+| [0410-split-array-largest-sum](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0410-split-array-largest-sum) |
 | [1140-stone-game-ii](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/1140-stone-game-ii) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/3964-minimum-lights-to-illuminate-a-road) |
@@ -648,6 +652,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0352-data-stream-as-disjoint-intervals](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0352-data-stream-as-disjoint-intervals) |
 | [0354-russian-doll-envelopes](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0354-russian-doll-envelopes) |
 | [0363-max-sum-of-rectangle-no-larger-than-k](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0363-max-sum-of-rectangle-no-larger-than-k) |
+| [0410-split-array-largest-sum](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0410-split-array-largest-sum) |
 ## Divide and Conquer
 |  |
 | ------- |
