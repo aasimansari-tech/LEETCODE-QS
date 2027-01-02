@@ -262,6 +262,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0212-word-search-ii](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0212-word-search-ii) |
 | [0214-shortest-palindrome](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0214-shortest-palindrome) |
 | [0224-basic-calculator](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0224-basic-calculator) |
+| [0257-binary-tree-paths](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0257-binary-tree-paths) |
 | [0273-integer-to-english-words](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0273-integer-to-english-words) |
 | [0282-expression-add-operators](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0282-expression-add-operators) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0297-serialize-and-deserialize-binary-tree) |
@@ -395,6 +396,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0207-course-schedule) |
 | [0226-invert-binary-tree](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0226-invert-binary-tree) |
+| [0257-binary-tree-paths](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0257-binary-tree-paths) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0329-longest-increasing-path-in-a-matrix) |
 | [0332-reconstruct-itinerary](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0332-reconstruct-itinerary) |
@@ -535,6 +537,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0126-word-ladder-ii](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0126-word-ladder-ii) |
 | [0140-word-break-ii](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0140-word-break-ii) |
 | [0212-word-search-ii](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0212-word-search-ii) |
+| [0257-binary-tree-paths](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0257-binary-tree-paths) |
 | [0282-expression-add-operators](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0282-expression-add-operators) |
 | [0301-remove-invalid-parentheses](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0301-remove-invalid-parentheses) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/3348-smallest-divisible-digit-product-ii) |
@@ -800,6 +803,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0144-binary-tree-preorder-traversal](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0145-binary-tree-postorder-traversal) |
 | [0226-invert-binary-tree](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0226-invert-binary-tree) |
+| [0257-binary-tree-paths](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0257-binary-tree-paths) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0297-serialize-and-deserialize-binary-tree) |
 ## Binary Tree
 |  |
@@ -830,6 +834,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0144-binary-tree-preorder-traversal](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0145-binary-tree-postorder-traversal) |
 | [0226-invert-binary-tree](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0226-invert-binary-tree) |
+| [0257-binary-tree-paths](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0257-binary-tree-paths) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0297-serialize-and-deserialize-binary-tree) |
 ## DP on Trees
 |  |
