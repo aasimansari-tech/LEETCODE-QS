@@ -258,6 +258,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0301-remove-invalid-parentheses](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0301-remove-invalid-parentheses) |
 | [0336-palindrome-pairs](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0336-palindrome-pairs) |
+| [0420-strong-password-checker](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0420-strong-password-checker) |
 | [1796-second-largest-digit-in-a-string](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/1796-second-largest-digit-in-a-string) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/2053-kth-distinct-string-in-an-array) |
@@ -470,6 +471,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0295-find-median-from-data-stream](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0295-find-median-from-data-stream) |
 | [0347-top-k-frequent-elements](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0347-top-k-frequent-elements) |
 | [0407-trapping-rain-water-ii](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0407-trapping-rain-water-ii) |
+| [0420-strong-password-checker](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0420-strong-password-checker) |
 | [0743-network-delay-time](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0743-network-delay-time) |
 ## Shortest Path
 |  |
@@ -527,6 +529,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0321-create-maximum-number](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0321-create-maximum-number) |
 | [0330-patching-array](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0330-patching-array) |
 | [0410-split-array-largest-sum](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0410-split-array-largest-sum) |
+| [0420-strong-password-checker](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0420-strong-password-checker) |
 | [1386-cinema-seat-allocation](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/1386-cinema-seat-allocation) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/3348-smallest-divisible-digit-product-ii) |
