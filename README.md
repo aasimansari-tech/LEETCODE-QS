@@ -91,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0407-trapping-rain-water-ii](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0407-trapping-rain-water-ii) |
 | [0410-split-array-largest-sum](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0410-split-array-largest-sum) |
 | [0417-pacific-atlantic-water-flow](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0417-pacific-atlantic-water-flow) |
+| [0446-arithmetic-slices-ii-subsequence](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0446-arithmetic-slices-ii-subsequence) |
 | [0877-stone-game](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0877-stone-game) |
 | [0994-rotting-oranges](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0994-rotting-oranges) |
 | [1140-stone-game-ii](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/1140-stone-game-ii) |
@@ -190,6 +191,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0354-russian-doll-envelopes](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0354-russian-doll-envelopes) |
 | [0403-frog-jump](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0403-frog-jump) |
 | [0410-split-array-largest-sum](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0410-split-array-largest-sum) |
+| [0446-arithmetic-slices-ii-subsequence](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0446-arithmetic-slices-ii-subsequence) |
 | [0877-stone-game](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/0877-stone-game) |
 | [1140-stone-game-ii](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/1140-stone-game-ii) |
 | [1406-stone-game-iii](https://github.com/aasimansari-tech/LEETCODE-QS/tree/master/1406-stone-game-iii) |
